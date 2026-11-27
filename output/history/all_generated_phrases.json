@@ -1829,7 +1829,28 @@
       "german": "Diese Herausforderung, das schaffst du.",
       "category": "Courage",
       "generated_at": "2026-08-09T13:51:11.598542"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "german": "Hallo, schön dich kennenzulernen.",
+      "transliteration": "",
+      "category": "Purpose",
+      "generated_at": "2026-11-27T11:42:01.405988"
+    },
+    {
+      "english": "Thank you very much.",
+      "german": "Vielen Dank.",
+      "transliteration": "",
+      "category": "Purpose",
+      "generated_at": "2026-11-27T11:42:01.406002"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "german": "Guten Morgen, einen schönen Tag noch.",
+      "transliteration": "",
+      "category": "Purpose",
+      "generated_at": "2026-11-27T11:42:01.406004"
     }
   ],
-  "last_updated": "2026-08-09T13:51:11.598544"
+  "last_updated": "2026-11-27T11:42:01.406006"
 }
