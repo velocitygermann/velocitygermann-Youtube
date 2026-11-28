@@ -1913,7 +1913,28 @@
       "transliteration": "",
       "category": "Time",
       "generated_at": "2026-11-28T12:41:00.544131"
+    },
+    {
+      "english": "Can you help me please.",
+      "german": "Können Sie mir bitte helfen.",
+      "transliteration": "",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-28T17:56:48.582275"
+    },
+    {
+      "english": "I would like a coffee please.",
+      "german": "Ich hätte gerne einen Kaffee.",
+      "transliteration": "",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-28T17:56:48.582289"
+    },
+    {
+      "english": "The food is delicious today.",
+      "german": "Das Essen ist heute köstlich.",
+      "transliteration": "",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-28T17:56:48.582290"
     }
   ],
-  "last_updated": "2026-11-28T12:41:00.544133"
+  "last_updated": "2026-11-28T17:56:48.582292"
 }
