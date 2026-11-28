@@ -1892,7 +1892,28 @@
       "transliteration": "",
       "category": "Inspiration",
       "generated_at": "2026-11-28T04:20:44.494195"
+    },
+    {
+      "english": "What time is it please.",
+      "german": "Wie spät ist es bitte.",
+      "transliteration": "",
+      "category": "Time",
+      "generated_at": "2026-11-28T12:41:00.544115"
+    },
+    {
+      "english": "Where is the train station.",
+      "german": "Wo ist der Bahnhof.",
+      "transliteration": "",
+      "category": "Time",
+      "generated_at": "2026-11-28T12:41:00.544129"
+    },
+    {
+      "english": "How much does this cost.",
+      "german": "Wie viel kostet das.",
+      "transliteration": "",
+      "category": "Time",
+      "generated_at": "2026-11-28T12:41:00.544131"
     }
   ],
-  "last_updated": "2026-11-28T04:20:44.494197"
+  "last_updated": "2026-11-28T12:41:00.544133"
 }
